@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Pengaturan lokal (berisi preferensi mesin sendiri)
+settings.local.json
+settings.local*.json
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Rahasia — jangan pernah ter-commit
+.env
+.env.*
+*.key
+*.pem
+credentials*
+secrets*

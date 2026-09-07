@@ -1,0 +1,156 @@
+Roboto	italic	sans-serif	100	https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRiA8.ttf
+Roboto	normal	sans-serif	100	https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbGmT.ttf
+Roboto	italic	sans-serif	200	https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHQiA8.ttf
+Roboto	normal	sans-serif	200	https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEbWmT.ttf
+Roboto	italic	sans-serif	300	https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QiA8.ttf
+Roboto	normal	sans-serif	300	https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabWmT.ttf
+Roboto	italic	sans-serif	400	https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQiA8.ttf
+Roboto	normal	sans-serif	400	https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf
+Roboto	italic	sans-serif	500	https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQiA8.ttf
+Roboto	normal	sans-serif	500	https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf
+Roboto	italic	sans-serif	600	https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLl_XiA8.ttf
+Roboto	normal	sans-serif	600	https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaammT.ttf
+Roboto	italic	sans-serif	700	https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXiA8.ttf
+Roboto	normal	sans-serif	700	https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf
+Roboto	italic	sans-serif	800	https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHXiA8.ttf
+Roboto	normal	sans-serif	800	https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEammT.ttf
+Roboto	italic	sans-serif	900	https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXiA8.ttf
+Roboto	normal	sans-serif	900	https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtammT.ttf
+Open Sans	italic	sans-serif	300	https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkaVc.ttf
+Open Sans	normal	sans-serif	300	https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4n.ttf
+Open Sans	italic	sans-serif	400	https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkaVc.ttf
+Open Sans	normal	sans-serif	400	https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4n.ttf
+Open Sans	italic	sans-serif	500	https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk_RkaVc.ttf
+Open Sans	normal	sans-serif	500	https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjr0C4n.ttf
+Open Sans	italic	sans-serif	600	https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjaVc.ttf
+Open Sans	normal	sans-serif	600	https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4n.ttf
+Open Sans	italic	sans-serif	700	https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjaVc.ttf
+Open Sans	normal	sans-serif	700	https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4n.ttf
+Open Sans	italic	sans-serif	800	https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjaVc.ttf
+Open Sans	normal	sans-serif	800	https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1y4n.ttf
+Lato	italic	sans-serif	100	https://fonts.gstatic.com/s/lato/v25/S6u-w4BMUTPHjxsIPy-v.ttf
+Lato	normal	sans-serif	100	https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHh30wWw.ttf
+Lato	italic	sans-serif	300	https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI9w2PHA.ttf
+Lato	normal	sans-serif	300	https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USew8.ttf
+Lato	italic	sans-serif	400	https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHjxswWw.ttf
+Lato	normal	sans-serif	400	https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHvxk.ttf
+Lato	italic	sans-serif	700	https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI5wqPHA.ttf
+Lato	normal	sans-serif	700	https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVew8.ttf
+Lato	italic	sans-serif	900	https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI3wiPHA.ttf
+Lato	normal	sans-serif	900	https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh50Xew8.ttf
+Montserrat	italic	sans-serif	100	https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R8aX8.ttf
+Montserrat	normal	sans-serif	100	https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Uw-.ttf
+Montserrat	italic	sans-serif	200	https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR9aX8.ttf
+Montserrat	normal	sans-serif	200	https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Ew-.ttf
+Montserrat	italic	sans-serif	300	https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9aX8.ttf
+Montserrat	normal	sans-serif	300	https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Ew-.ttf
+Montserrat	italic	sans-serif	400	https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9aX8.ttf
+Montserrat	normal	sans-serif	400	https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf
+Montserrat	italic	sans-serif	500	https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq5Z9aX8.ttf
+Montserrat	normal	sans-serif	500	https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Ew-.ttf
+Montserrat	italic	sans-serif	600	https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq3p6aX8.ttf
+Montserrat	normal	sans-serif	600	https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-.ttf
+Montserrat	italic	sans-serif	700	https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq0N6aX8.ttf
+Montserrat	normal	sans-serif	700	https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf
+Montserrat	italic	sans-serif	800	https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR6aX8.ttf
+Montserrat	normal	sans-serif	800	https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-.ttf
+Montserrat	italic	sans-serif	900	https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqw16aX8.ttf
+Montserrat	normal	sans-serif	900	https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvP70w-.ttf
+Inter	italic	sans-serif	100	https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcviYwYZ90QcKnWBl50Kje1SCdY.ttf
+Inter	normal	sans-serif	100	https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMo.ttf
+Inter	italic	sans-serif	200	https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcviYwYZ90QcKnWBl50KDu5SCdY.ttf
+Inter	normal	sans-serif	200	https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIa2boKoduKmMo.ttf
+Inter	italic	sans-serif	300	https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcviYwYZ90QcKnWBl50K0O5SCdY.ttf
+Inter	normal	sans-serif	300	https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIE2boKoduKmMo.ttf
+Inter	italic	sans-serif	400	https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcviYwYZ90QcKnWBl50Kju5SCdY.ttf
+Inter	normal	sans-serif	400	https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMo.ttf
+Inter	italic	sans-serif	500	https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcviYwYZ90QcKnWBl50KvO5SCdY.ttf
+Inter	normal	sans-serif	500	https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjJa2boKoduKmMo.ttf
+Inter	italic	sans-serif	600	https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcviYwYZ90QcKnWBl50KUOlSCdY.ttf
+Inter	normal	sans-serif	600	https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjK22boKoduKmMo.ttf
+Inter	italic	sans-serif	700	https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcviYwYZ90QcKnWBl50KaelSCdY.ttf
+Inter	normal	sans-serif	700	https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjKP2boKoduKmMo.ttf
+Inter	italic	sans-serif	800	https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcviYwYZ90QcKnWBl50KDulSCdY.ttf
+Inter	normal	sans-serif	800	https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjLa2boKoduKmMo.ttf
+Inter	italic	sans-serif	900	https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcviYwYZ90QcKnWBl50KJOlSCdY.ttf
+Inter	normal	sans-serif	900	https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjLz2boKoduKmMo.ttf
+Poppins	italic	sans-serif	100	https://fonts.gstatic.com/s/poppins/v22/pxiAyp8kv8JHgFVrJJLmE3tF.ttf
+Poppins	normal	sans-serif	100	https://fonts.gstatic.com/s/poppins/v22/pxiGyp8kv8JHgFVrLPTed3FBGPaTSQ.ttf
+Poppins	italic	sans-serif	200	https://fonts.gstatic.com/s/poppins/v22/pxiDyp8kv8JHgFVrJJLmv1plEN4C.ttf
+Poppins	normal	sans-serif	200	https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLFj_V1tvFP-KUEg.ttf
+Poppins	italic	sans-serif	300	https://fonts.gstatic.com/s/poppins/v22/pxiDyp8kv8JHgFVrJJLm21llEN4C.ttf
+Poppins	normal	sans-serif	300	https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLDz8V1tvFP-KUEg.ttf
+Poppins	italic	sans-serif	400	https://fonts.gstatic.com/s/poppins/v22/pxiGyp8kv8JHgFVrJJLed3FBGPaTSQ.ttf
+Poppins	normal	sans-serif	400	https://fonts.gstatic.com/s/poppins/v22/pxiEyp8kv8JHgFVrFJA.ttf
+Poppins	italic	sans-serif	500	https://fonts.gstatic.com/s/poppins/v22/pxiDyp8kv8JHgFVrJJLmg1hlEN4C.ttf
+Poppins	normal	sans-serif	500	https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLGT9V1tvFP-KUEg.ttf
+Poppins	italic	sans-serif	600	https://fonts.gstatic.com/s/poppins/v22/pxiDyp8kv8JHgFVrJJLmr19lEN4C.ttf
+Poppins	normal	sans-serif	600	https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLEj6V1tvFP-KUEg.ttf
+Poppins	italic	sans-serif	700	https://fonts.gstatic.com/s/poppins/v22/pxiDyp8kv8JHgFVrJJLmy15lEN4C.ttf
+Poppins	normal	sans-serif	700	https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLCz7V1tvFP-KUEg.ttf
+Poppins	italic	sans-serif	800	https://fonts.gstatic.com/s/poppins/v22/pxiDyp8kv8JHgFVrJJLm111lEN4C.ttf
+Poppins	normal	sans-serif	800	https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLDD4V1tvFP-KUEg.ttf
+Poppins	italic	sans-serif	900	https://fonts.gstatic.com/s/poppins/v22/pxiDyp8kv8JHgFVrJJLm81xlEN4C.ttf
+Poppins	normal	sans-serif	900	https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLBT5V1tvFP-KUEg.ttf
+Nunito	italic	sans-serif	200	https://fonts.gstatic.com/s/nunito/v28/XRXK3I6Li01BKofIMPyPbj8d7IEAGXNiLXA3iqzbXWnoeg.ttf
+Nunito	normal	sans-serif	200	https://fonts.gstatic.com/s/nunito/v28/XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTQ3j6zbXWjgeg.ttf
+Nunito	italic	sans-serif	300	https://fonts.gstatic.com/s/nunito/v28/XRXK3I6Li01BKofIMPyPbj8d7IEAGXNi83A3iqzbXWnoeg.ttf
+Nunito	normal	sans-serif	300	https://fonts.gstatic.com/s/nunito/v28/XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTo3j6zbXWjgeg.ttf
+Nunito	italic	sans-serif	400	https://fonts.gstatic.com/s/nunito/v28/XRXK3I6Li01BKofIMPyPbj8d7IEAGXNiLXA3iqzbXWnoeg.ttf
+Nunito	normal	sans-serif	400	https://fonts.gstatic.com/s/nunito/v28/XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTQ3j6zbXWjgeg.ttf
+Nunito	italic	sans-serif	500	https://fonts.gstatic.com/s/nunito/v28/XRXK3I6Li01BKofIMPyPbj8d7IEAGXNiwXA3iqzbXWnoeg.ttf
+Nunito	normal	sans-serif	500	https://fonts.gstatic.com/s/nunito/v28/XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdRY3j6zbXWjgeg.ttf
+Nunito	italic	sans-serif	600	https://fonts.gstatic.com/s/nunito/v28/XRXK3I6Li01BKofIMPyPbj8d7IEAGXNiLXc0iqzbXWnoeg.ttf
+Nunito	normal	sans-serif	600	https://fonts.gstatic.com/s/nunito/v28/XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdfo0j6zbXWjgeg.ttf
+Nunito	italic	sans-serif	700	https://fonts.gstatic.com/s/nunito/v28/XRXK3I6Li01BKofIMPyPbj8d7IEAGXNiFHc0iqzbXWnoeg.ttf
+Nunito	normal	sans-serif	700	https://fonts.gstatic.com/s/nunito/v28/XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdcM0j6zbXWjgeg.ttf
+Nunito	italic	sans-serif	800	https://fonts.gstatic.com/s/nunito/v28/XRXK3I6Li01BKofIMPyPbj8d7IEAGXNic3c0iqzbXWnoeg.ttf
+Nunito	normal	sans-serif	800	https://fonts.gstatic.com/s/nunito/v28/XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdaQ0j6zbXWjgeg.ttf
+Nunito	italic	sans-serif	900	https://fonts.gstatic.com/s/nunito/v28/XRXK3I6Li01BKofIMPyPbj8d7IEAGXNiWnc0iqzbXWnoeg.ttf
+Nunito	normal	sans-serif	900	https://fonts.gstatic.com/s/nunito/v28/XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdY00j6zbXWjgeg.ttf
+Raleway	italic	sans-serif	100	https://fonts.gstatic.com/s/raleway/v34/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4WjNPrQVIT9c2c8.ttf
+Raleway	normal	sans-serif	100	https://fonts.gstatic.com/s/raleway/v34/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvao4CPNLA3JC9c.ttf
+Raleway	italic	sans-serif	200	https://fonts.gstatic.com/s/raleway/v34/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4ejMPrQVIT9c2c8.ttf
+Raleway	normal	sans-serif	200	https://fonts.gstatic.com/s/raleway/v34/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVtaooCPNLA3JC9c.ttf
+Raleway	italic	sans-serif	300	https://fonts.gstatic.com/s/raleway/v34/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4TbMPrQVIT9c2c8.ttf
+Raleway	normal	sans-serif	300	https://fonts.gstatic.com/s/raleway/v34/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVuEooCPNLA3JC9c.ttf
+Raleway	italic	sans-serif	400	https://fonts.gstatic.com/s/raleway/v34/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4WjMPrQVIT9c2c8.ttf
+Raleway	normal	sans-serif	400	https://fonts.gstatic.com/s/raleway/v34/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvaooCPNLA3JC9c.ttf
+Raleway	italic	sans-serif	500	https://fonts.gstatic.com/s/raleway/v34/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4VrMPrQVIT9c2c8.ttf
+Raleway	normal	sans-serif	500	https://fonts.gstatic.com/s/raleway/v34/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvoooCPNLA3JC9c.ttf
+Raleway	italic	sans-serif	600	https://fonts.gstatic.com/s/raleway/v34/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4bbLPrQVIT9c2c8.ttf
+Raleway	normal	sans-serif	600	https://fonts.gstatic.com/s/raleway/v34/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVsEpYCPNLA3JC9c.ttf
+Raleway	italic	sans-serif	700	https://fonts.gstatic.com/s/raleway/v34/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4Y_LPrQVIT9c2c8.ttf
+Raleway	normal	sans-serif	700	https://fonts.gstatic.com/s/raleway/v34/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVs9pYCPNLA3JC9c.ttf
+Raleway	italic	sans-serif	800	https://fonts.gstatic.com/s/raleway/v34/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4ejLPrQVIT9c2c8.ttf
+Raleway	normal	sans-serif	800	https://fonts.gstatic.com/s/raleway/v34/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVtapYCPNLA3JC9c.ttf
+Raleway	italic	sans-serif	900	https://fonts.gstatic.com/s/raleway/v34/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4cHLPrQVIT9c2c8.ttf
+Raleway	normal	sans-serif	900	https://fonts.gstatic.com/s/raleway/v34/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVtzpYCPNLA3JC9c.ttf
+Playfair Display	italic	serif	400	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_qiTbtbK-F2rA0s.ttf
+Playfair Display	normal	serif	400	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvUDQZNLo_U2r.ttf
+Playfair Display	italic	serif	500	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_pqTbtbK-F2rA0s.ttf
+Playfair Display	normal	serif	500	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKd3vUDQZNLo_U2r.ttf
+Playfair Display	italic	serif	600	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_naUbtbK-F2rA0s.ttf
+Playfair Display	normal	serif	600	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebukDQZNLo_U2r.ttf
+Playfair Display	italic	serif	700	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_k-UbtbK-F2rA0s.ttf
+Playfair Display	normal	serif	700	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQZNLo_U2r.ttf
+Playfair Display	italic	serif	800	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_iCUbtbK-F2rA0s.ttf
+Playfair Display	normal	serif	800	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKfFukDQZNLo_U2r.ttf
+Playfair Display	italic	serif	900	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_gmUbtbK-F2rA0s.ttf
+Playfair Display	normal	serif	900	https://fonts.gstatic.com/s/playfairdisplay/v37/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKfsukDQZNLo_U2r.ttf
+Source Code Pro	italic	monospace	200	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_QiYsKILxRpg3hIP6sJ7fM7PqlOPHYvDP_W9O7GQTT7ErpmigvdYek.ttf
+Source Code Pro	normal	monospace	200	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_SiYsKILxRpg3hIP6sJ7fM7PqhOevXtMIxnPbutG-_N1Cq4Lra.ttf
+Source Code Pro	italic	monospace	300	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_QiYsKILxRpg3hIP6sJ7fM7PqlOPHYvDP_W9O7GQTTMkrpmigvdYek.ttf
+Source Code Pro	normal	monospace	300	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_SiYsKILxRpg3hIP6sJ7fM7PqhOevXtMIxnPbuCm-_N1Cq4Lra.ttf
+Source Code Pro	italic	monospace	400	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_QiYsKILxRpg3hIP6sJ7fM7PqlOPHYvDP_W9O7GQTTbErpmigvdYek.ttf
+Source Code Pro	normal	monospace	400	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_SiYsKILxRpg3hIP6sJ7fM7PqhOevXtMIxnPbutG-_N1Cq4Lra.ttf
+Source Code Pro	italic	monospace	500	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_QiYsKILxRpg3hIP6sJ7fM7PqlOPHYvDP_W9O7GQTTXkrpmigvdYek.ttf
+Source Code Pro	normal	monospace	500	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_SiYsKILxRpg3hIP6sJ7fM7PqhOevXtMIxnPbuZm-_N1Cq4Lra.ttf
+Source Code Pro	italic	monospace	600	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_QiYsKILxRpg3hIP6sJ7fM7PqlOPHYvDP_W9O7GQTTskXpmigvdYek.ttf
+Source Code Pro	normal	monospace	600	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_SiYsKILxRpg3hIP6sJ7fM7PqhOevXtMIxnPbuim6_N1Cq4Lra.ttf
+Source Code Pro	italic	monospace	700	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_QiYsKILxRpg3hIP6sJ7fM7PqlOPHYvDP_W9O7GQTTi0XpmigvdYek.ttf
+Source Code Pro	normal	monospace	700	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_SiYsKILxRpg3hIP6sJ7fM7PqhOevXtMIxnPbus26_N1Cq4Lra.ttf
+Source Code Pro	italic	monospace	800	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_QiYsKILxRpg3hIP6sJ7fM7PqlOPHYvDP_W9O7GQTT7EXpmigvdYek.ttf
+Source Code Pro	normal	monospace	800	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_SiYsKILxRpg3hIP6sJ7fM7PqhOevXtMIxnPbuNG6_N1Cq4Lra.ttf
+Source Code Pro	italic	monospace	900	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_QiYsKILxRpg3hIP6sJ7fM7PqlOPHYvDP_W9O7GQTTxUXpmigvdYek.ttf
+Source Code Pro	normal	monospace	900	https://fonts.gstatic.com/s/sourcecodepro/v23/HI_SiYsKILxRpg3hIP6sJ7fM7PqhOevXtMIxnPbuHW6_N1Cq4Lra.ttf
