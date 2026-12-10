@@ -1,6 +1,6 @@
 # Lisensi & Atribusi
 
-Repo ini berisi materi dari **empat sumber berbeda dengan lisensi berbeda**.
+Repo ini berisi materi dari **lima sumber berbeda dengan lisensi berbeda**.
 Baca bagian yang sesuai sebelum memakai ulang atau menyebarkan.
 
 ---
@@ -99,4 +99,41 @@ Teks lisensi lengkap ada di `licenses/marketingskills-MIT.txt`.
   `seo-audit` dan `schema` menggarap wilayah yang sama dengan kerangka Inggris.
   Kalau keduanya terpicu bersamaan, `seo-analytics` yang menang untuk pekerjaan
   lokal — ia yang tahu konteks Indonesia.
+
+---
+
+## 5. Superpowers (Jesse Vincent) — MIT
+
+Lima belas skill berikut diambil dari
+[github.com/obra/superpowers](https://github.com/obra/superpowers)
+(MIT, rilis `v7.0.2`, commit `22f0b46`), disalin 10 Des 2026:
+
+`brainstorming`, `diagnosing-superpowers`, `dispatching-parallel-agents`,
+`executing-plans`, `finishing-a-development-branch`, `receiving-code-review`,
+`requesting-code-review`, `subagent-driven-development`, `systematic-debugging`,
+`test-driven-development`, `using-git-worktrees`, `using-superpowers`,
+`verification-before-completion`, `writing-plans`, `writing-skills`
+
+Hak cipta © Jesse Vincent. Teks lisensi lengkap ada di `licenses/superpowers-MIT.txt`.
+
+**Yang perlu diperhatikan:**
+
+- **Satu perubahan dari aslinya:** rujukan antar-skill berawalan plugin
+  (`superpowers:brainstorming`) diganti nama biasa (`brainstorming`), karena di
+  folder `skills/` biasa skill dipanggil tanpa awalan. Selain itu isinya sama
+  persis dengan rilis `v7.0.2`.
+- **Hook `SessionStart` tidak ikut.** Di plugin aslinya, hook itu menyuntikkan
+  `using-superpowers` di awal setiap sesi supaya skill lain terpicu otomatis.
+  Tanpa hook, skill tetap bisa dipanggil, tapi pemicunya lebih lemah.
+- **Pilih salah satu: salinan ini atau plugin resminya**, jangan dua-duanya —
+  nanti setiap skill muncul dua kali. Plugin resmi mendapat update otomatis dan
+  membawa hook-nya:
+
+  ```
+  /plugin install superpowers@claude-plugins-official
+  ```
+
+- **Beririsan dengan isi repo:** `writing-skills` ↔ `skill-creator`,
+  `systematic-debugging` ↔ agent `debugger`, `requesting-code-review` ↔ agent
+  `code-reviewer`. Lihat tabel "Memilih skill" di `SKILLS.md`.
 

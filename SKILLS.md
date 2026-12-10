@@ -7,7 +7,7 @@ skill dipakai, lalu baca seluruh `SKILL.md` sebelum mengerjakan tugasnya. Berkas
 `assets/` hanya dibuka bila `SKILL.md` menyuruh. Kolom **Butuh** menyebut syarat di luar repo; tanpa syarat itu skill
 tidak bisa dipakai penuh.
 
-Jumlah: **33 skill**. Lisensi tiap kelompok: lihat [NOTICE.md](NOTICE.md).
+Jumlah: **48 skill**. Lisensi tiap kelompok: lihat [NOTICE.md](NOTICE.md).
 
 ## Buatan Ozolab Indonesia (MIT, Bahasa Indonesia)
 
@@ -54,6 +54,31 @@ Beririsan dengan `seo-analytics`: untuk situs dan konteks Indonesia, `seo-analyt
 | [`webapp-testing`](skills/webapp-testing/SKILL.md) | Menguji web app lokal dengan Playwright: screenshot, log browser | Playwright |
 | [`xlsx`](skills/xlsx/SKILL.md) | Membuat atau mengedit spreadsheet `.xlsx`/`.csv` | Python + openpyxl |
 
+## Superpowers — Jesse Vincent (MIT, Bahasa Inggris)
+
+Alur kerja pengembangan perangkat lunak yang disiplin: rancang dulu, rencanakan, TDD, debug sistematis, verifikasi
+sebelum klaim selesai. Skill-skill ini saling memanggil dengan nama biasa (mis. `writing-plans` menyuruh memakai
+`executing-plans`). `using-superpowers` adalah pintu masuknya. Jangan dipasang bersamaan dengan plugin `superpowers`
+resmi (lihat [NOTICE.md](NOTICE.md)).
+
+| Skill | Kapan dipakai | Butuh |
+|---|---|---|
+| [`using-superpowers`](skills/using-superpowers/SKILL.md) | Awal setiap percakapan: cara menemukan dan memakai skill | — |
+| [`brainstorming`](skills/brainstorming/SKILL.md) | Sebelum pekerjaan kreatif apa pun: fitur baru, komponen, perubahan perilaku | Node.js (companion visual, opsional) |
+| [`writing-plans`](skills/writing-plans/SKILL.md) | Sudah ada spesifikasi untuk tugas multi-langkah, sebelum menyentuh kode | — |
+| [`executing-plans`](skills/executing-plans/SKILL.md) | Menjalankan rencana implementasi sendiri, tanpa subagent | — |
+| [`subagent-driven-development`](skills/subagent-driven-development/SKILL.md) | Menjalankan rencana dengan tugas-tugas independen lewat subagent | Tool subagent |
+| [`dispatching-parallel-agents`](skills/dispatching-parallel-agents/SKILL.md) | Ada 2+ tugas independen yang bisa dikerjakan paralel | Tool subagent |
+| [`test-driven-development`](skills/test-driven-development/SKILL.md) | Mengimplementasi fitur atau bugfix, sebelum menulis kode implementasi | — |
+| [`systematic-debugging`](skills/systematic-debugging/SKILL.md) | Ada bug, tes gagal, atau perilaku aneh, sebelum mengusulkan perbaikan | — |
+| [`verification-before-completion`](skills/verification-before-completion/SKILL.md) | Sebelum mengklaim selesai/lulus, commit, atau membuat PR | — |
+| [`requesting-code-review`](skills/requesting-code-review/SKILL.md) | Selesai mengerjakan tugas/fitur besar, sebelum merge | — |
+| [`receiving-code-review`](skills/receiving-code-review/SKILL.md) | Menerima masukan review, sebelum menerapkan saran | — |
+| [`using-git-worktrees`](skills/using-git-worktrees/SKILL.md) | Pekerjaan fitur yang perlu terisolasi dari workspace saat ini | git |
+| [`finishing-a-development-branch`](skills/finishing-a-development-branch/SKILL.md) | Implementasi selesai dan tes lulus, perlu memutuskan cara integrasi | git |
+| [`writing-skills`](skills/writing-skills/SKILL.md) | Membuat atau mengedit skill dengan pendekatan TDD | — |
+| [`diagnosing-superpowers`](skills/diagnosing-superpowers/SKILL.md) | Sesi superpowers berjalan buruk dan user ingin tahu sebabnya | — |
+
 ## Higgsfield (milik Higgsfield AI, bukan lisensi repo ini)
 
 Semua skill di bawah butuh **akun & langganan Higgsfield** serta CLI `higgsfield`.
@@ -78,3 +103,6 @@ Semua skill di bawah butuh **akun & langganan Higgsfield** serta CLI `higgsfield
 | SEO situs Indonesia | `seo-analytics`, lalu `seo-audit`/`schema` untuk detail |
 | PDF dari kode React | `react-pdf`; olah berkas PDF yang sudah ada: `pdf` |
 | Desain halaman web | `frontend-design`; visual statis: `canvas-design` |
+| Membuat skill baru | `skill-creator` (eval & benchmark) atau `writing-skills` (uji tekanan ala TDD) |
+| Debugging | `systematic-debugging` di sesi utama; agent `debugger` untuk didelegasikan |
+| Review kode | `requesting-code-review` / `receiving-code-review`; agent `code-reviewer` untuk didelegasikan |
