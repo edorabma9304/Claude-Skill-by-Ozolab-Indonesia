@@ -16,7 +16,7 @@ Atau kalau mau dipakai di semua project, salin ke `~/.claude/`.
 
 ## Isi
 
-### `skills/` — 23 skill
+### `skills/` — 32 skill
 
 **Buatan sendiri (Bahasa Indonesia):**
 
@@ -31,6 +31,11 @@ Atau kalau mau dipakai di semua project, salin ke `~/.claude/`.
 **Dari Anthropic** (Apache 2.0 — lihat [NOTICE.md](NOTICE.md)):
 `canvas-design`, `claude-api`, `clone-website`, `frontend-design`, `mcp-builder`,
 `pdf`, `react-pdf`, `skill-creator`, `webapp-testing`, `xlsx`
+
+**Marketing dari Corey Haines** (MIT — lihat [NOTICE.md](NOTICE.md)):
+`product-marketing` (pondasi, dibaca skill lain lebih dulu), `copywriting`, `cro`,
+`competitors`, `directory-submissions`, `programmatic-seo`, `schema`, `seo-audit`,
+`site-architecture`
 
 **Dari Higgsfield** (lihat [NOTICE.md](NOTICE.md) — butuh langganan Higgsfield):
 `higgsfield-brandkit`, `higgsfield-generate`, `higgsfield-marketplace-cards`,
