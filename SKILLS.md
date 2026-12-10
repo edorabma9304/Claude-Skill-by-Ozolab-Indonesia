@@ -1,0 +1,80 @@
+# Katalog Skill
+
+Daftar lengkap skill di repo ini, dalam format yang mudah dibaca manusia maupun AI agent.
+
+**Untuk AI agent:** setiap skill ada di `skills/<nama>/SKILL.md`. Baca frontmatter `description` untuk tahu kapan
+skill dipakai, lalu baca seluruh `SKILL.md` sebelum mengerjakan tugasnya. Berkas di `references/`, `scripts/`, dan
+`assets/` hanya dibuka bila `SKILL.md` menyuruh. Kolom **Butuh** menyebut syarat di luar repo; tanpa syarat itu skill
+tidak bisa dipakai penuh.
+
+Jumlah: **33 skill**. Lisensi tiap kelompok: lihat [NOTICE.md](NOTICE.md).
+
+## Buatan Ozolab Indonesia (MIT, Bahasa Indonesia)
+
+| Skill | Kapan dipakai | Butuh |
+|---|---|---|
+| [`kirim-ozolab`](skills/kirim-ozolab/SKILL.md) | Kirim/terima WhatsApp lewat gateway Kirim by Ozolab (`api.kirim.ozolab.id`): kirim teks, media, template, interaktif, lokasi; balas Messenger/Instagram/Threads; webhook `X-Kirim-Signature`; tangani kode galat | Akun Kirim, nomor WA Business tersambung, API key `kirim_…` |
+| [`whatsapp-api`](skills/whatsapp-api/SKILL.md) | Integrasi WhatsApp umum: link `wa.me`, WhatsApp Cloud API langsung, Fonnte, Wablas, chatbot, notifikasi order/tagihan | Tergantung penyedia |
+| [`cpanel`](skills/cpanel/SKILL.md) | Deploy & kelola shared hosting via cPanel/WHM: domain, SSL, email, MySQL, cron, file manager | Akses cPanel |
+| [`devops`](skills/devops/SKILL.md) | Docker, docker-compose, CI/CD (GitHub Actions/GitLab CI), Nginx, deploy ke Vercel/Netlify/VPS | — |
+| [`finance`](skills/finance/SKILL.md) | Hitung HPP/COGS, laba rugi, margin, cash flow, pajak, break-even, laporan keuangan usaha | — |
+| [`seo-analytics`](skills/seo-analytics/SKILL.md) | Meta tags, Open Graph, structured data, GA4, Core Web Vitals, Lighthouse untuk situs Indonesia | — |
+
+## Marketing — Corey Haines (MIT, Bahasa Inggris)
+
+`product-marketing` adalah pondasi: delapan skill lain membaca berkas `.agents/product-marketing.md` yang ia tulis.
+Jalankan `product-marketing` dulu di proyek baru.
+
+| Skill | Kapan dipakai | Butuh |
+|---|---|---|
+| [`product-marketing`](skills/product-marketing/SKILL.md) | Membuat/memperbarui konteks produk: positioning, audiens, ICP | — |
+| [`copywriting`](skills/copywriting/SKILL.md) | Menulis atau memperbaiki copy halaman: homepage, landing, pricing, fitur | — |
+| [`cro`](skills/cro/SKILL.md) | Menaikkan konversi halaman marketing atau formulir | — |
+| [`competitors`](skills/competitors/SKILL.md) | Halaman perbandingan & "alternatif X" untuk SEO dan sales | — |
+| [`directory-submissions`](skills/directory-submissions/SKILL.md) | Mendaftarkan produk ke direktori startup/SaaS/AI untuk backlink | — |
+| [`programmatic-seo`](skills/programmatic-seo/SKILL.md) | Halaman SEO massal dari template + data (lokasi, kategori, "X vs Y") | — |
+| [`schema`](skills/schema/SKILL.md) | Schema markup / JSON-LD / rich snippets | — |
+| [`seo-audit`](skills/seo-audit/SKILL.md) | Audit SEO teknis & on-page, diagnosa kenapa tidak ranking | — |
+| [`site-architecture`](skills/site-architecture/SKILL.md) | Hierarki halaman, navigasi, struktur URL, internal linking, sitemap | — |
+
+Beririsan dengan `seo-analytics`: untuk situs dan konteks Indonesia, `seo-analytics` didahulukan.
+
+## Anthropic (Apache 2.0)
+
+| Skill | Kapan dipakai | Butuh |
+|---|---|---|
+| [`canvas-design`](skills/canvas-design/SKILL.md) | Poster, karya visual statis, desain `.png`/`.pdf` | — |
+| [`claude-api`](skills/claude-api/SKILL.md) | Membangun aplikasi dengan Claude API / Anthropic SDK / Agent SDK | API key Anthropic |
+| [`clone-website`](skills/clone-website/SKILL.md) | Merekonstruksi situs dari URL: aset, CSS, konten per bagian | — |
+| [`frontend-design`](skills/frontend-design/SKILL.md) | Antarmuka web berkualitas produksi: komponen, halaman, dashboard | — |
+| [`mcp-builder`](skills/mcp-builder/SKILL.md) | Membuat server MCP (Python FastMCP / Node SDK) | — |
+| [`pdf`](skills/pdf/SKILL.md) | Baca, gabung, pisah, isi form, watermark, OCR berkas PDF | Python + pustaka PDF |
+| [`react-pdf`](skills/react-pdf/SKILL.md) | Membuat PDF (invoice, laporan) dengan `@react-pdf/renderer` | Node.js |
+| [`skill-creator`](skills/skill-creator/SKILL.md) | Membuat, menguji, dan memperbaiki skill | Python |
+| [`webapp-testing`](skills/webapp-testing/SKILL.md) | Menguji web app lokal dengan Playwright: screenshot, log browser | Playwright |
+| [`xlsx`](skills/xlsx/SKILL.md) | Membuat atau mengedit spreadsheet `.xlsx`/`.csv` | Python + openpyxl |
+
+## Higgsfield (milik Higgsfield AI, bukan lisensi repo ini)
+
+Semua skill di bawah butuh **akun & langganan Higgsfield** serta CLI `higgsfield`.
+
+| Skill | Kapan dipakai |
+|---|---|
+| [`higgsfield-generate`](skills/higgsfield-generate/SKILL.md) | Generate gambar, video, audio, 3D |
+| [`higgsfield-brandkit`](skills/higgsfield-brandkit/SKILL.md) | Sistem brand lengkap: palet, logo, tipografi, mockup, brandbook |
+| [`higgsfield-product-photoshoot`](skills/higgsfield-product-photoshoot/SKILL.md) | Foto produk studio/lifestyle |
+| [`higgsfield-marketplace-cards`](skills/higgsfield-marketplace-cards/SKILL.md) | Gambar listing marketplace & konten A+ |
+| [`higgsfield-soul-id`](skills/higgsfield-soul-id/SKILL.md) | Melatih model wajah (Soul Character) |
+| [`higgsfield-video-explainer`](skills/higgsfield-video-explainer/SKILL.md) | Video explainer bernarasi dari blok 10 detik |
+| [`higgsfield-websites`](skills/higgsfield-websites/SKILL.md) | Membangun & deploy situs, app, game via `higgsfield website` |
+| [`higgsfield-youtube-thumbnail`](skills/higgsfield-youtube-thumbnail/SKILL.md) | Thumbnail YouTube & cover video vertikal |
+
+## Memilih skill bila tumpang tindih
+
+| Tugas | Pakai |
+|---|---|
+| WhatsApp lewat Kirim by Ozolab | `kirim-ozolab` |
+| WhatsApp lewat penyedia lain / Cloud API langsung | `whatsapp-api` |
+| SEO situs Indonesia | `seo-analytics`, lalu `seo-audit`/`schema` untuk detail |
+| PDF dari kode React | `react-pdf`; olah berkas PDF yang sudah ada: `pdf` |
+| Desain halaman web | `frontend-design`; visual statis: `canvas-design` |

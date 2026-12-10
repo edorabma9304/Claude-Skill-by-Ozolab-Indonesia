@@ -12,12 +12,13 @@ Copyright (c) 2026 Ozolab Indonesia
 File `LICENSE` di root **hanya berlaku untuk bagian ini**:
 
 - `skills/cpanel/`
+- `skills/kirim-ozolab/`
 - `skills/devops/`
 - `skills/finance/`
 - `skills/seo-analytics/`
 - `skills/whatsapp-api/`
 - `rules/`, `agents/`, `commands/`, `hooks/`
-- `README.md`, `NOTICE.md`, `.gitignore`, `settings.json`
+- `README.md`, `SKILLS.md`, `NOTICE.md`, `.gitignore`, `settings.json`
 
 Bebas dipakai, dimodifikasi, dan disebarkan.
 
