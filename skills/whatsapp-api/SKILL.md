@@ -7,6 +7,8 @@ description: "Skill untuk integrasi WhatsApp Business API — kirim pesan, notif
 
 Skill untuk integrasi WhatsApp Business API dalam aplikasi — kirim tagihan, notifikasi pesanan, reminder, dan customer service.
 
+> Kalau integrasinya lewat gateway **Kirim by Ozolab** (`api.kirim.ozolab.id`, API key `kirim_…`), pakai skill `kirim-ozolab`. Skill itu berisi endpoint, kode galat, dan verifikasi webhook yang tepat untuk Kirim.
+
 ---
 
 ## Opsi Integrasi

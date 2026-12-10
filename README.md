@@ -1,64 +1,73 @@
-# Koleksi Claude Code — Skills, Rules, Agents & Commands
+# Claude Skill by Ozolab Indonesia
 
-Kumpulan konfigurasi [Claude Code](https://claude.com/claude-code) yang saya pakai
-sehari-hari: skill, aturan proyek, subagent, slash command, dan hook.
+Kumpulan konfigurasi [Claude Code](https://claude.com/claude-code) yang dipakai sehari-hari di Ozolab Indonesia:
+**33 skill**, 8 aturan proyek, 7 subagent, 5 slash command, dan 2 hook.
 
-## Cara Pakai
+- Daftar lengkap skill, kapan dipakai, dan syaratnya: **[SKILLS.md](SKILLS.md)**
+- Lisensi & atribusi pihak ketiga: **[NOTICE.md](NOTICE.md)**
 
-Salin isi repo ini ke folder `.claude/` di root project kamu:
+## Cara pasang
+
+Untuk satu proyek, salin ke folder `.claude/` di root proyek:
 
 ```bash
-git clone https://github.com/<user>/<repo>.git
-cp -r <repo>/{skills,rules,agents,commands,hooks} /path/ke/project/.claude/
+git clone https://github.com/edorabma9304/Claude-Skill-by-Ozolab-Indonesia.git
+mkdir -p /path/ke/proyek/.claude
+cp -r Claude-Skill-by-Ozolab-Indonesia/{skills,rules,agents,commands,hooks} /path/ke/proyek/.claude/
 ```
 
-Atau kalau mau dipakai di semua project, salin ke `~/.claude/`.
+Untuk semua proyek, salin ke `~/.claude/`.
 
-## Isi
+Cukup satu skill saja? Salin foldernya:
 
-### `skills/` — 23 skill
+```bash
+cp -r Claude-Skill-by-Ozolab-Indonesia/skills/kirim-ozolab ~/.claude/skills/
+```
 
-**Buatan sendiri (Bahasa Indonesia):**
+Setiap skill yang terpasang menambah nama dan deskripsinya ke konteks di **setiap** sesi. Pasang yang memang dipakai.
 
-| Skill | Fungsi |
+## Isi repo
+
+```
+skills/     33 skill — satu folder per skill, berisi SKILL.md (+ references/, scripts/, assets/ bila perlu)
+rules/      8 aturan proyek, dibaca Claude Code sebagai instruksi
+agents/     7 subagent
+commands/   5 slash command
+hooks/      2 hook shell
+settings.json   izin dasar Claude Code (baca berkas, npm, git)
+SKILLS.md   katalog skill
+NOTICE.md   lisensi per kelompok skill
+```
+
+### Skill
+
+| Kelompok | Skill | Lisensi |
+|---|---|---|
+| Buatan Ozolab (Bahasa Indonesia) | `kirim-ozolab`, `whatsapp-api`, `cpanel`, `devops`, `finance`, `seo-analytics` | MIT |
+| Marketing — Corey Haines | `product-marketing`, `copywriting`, `cro`, `competitors`, `directory-submissions`, `programmatic-seo`, `schema`, `seo-audit`, `site-architecture` | MIT |
+| Anthropic | `canvas-design`, `claude-api`, `clone-website`, `frontend-design`, `mcp-builder`, `pdf`, `react-pdf`, `skill-creator`, `webapp-testing`, `xlsx` | Apache 2.0 |
+| Higgsfield (butuh langganan Higgsfield) | `higgsfield-generate`, `higgsfield-brandkit`, `higgsfield-product-photoshoot`, `higgsfield-marketplace-cards`, `higgsfield-soul-id`, `higgsfield-video-explainer`, `higgsfield-websites`, `higgsfield-youtube-thumbnail` | Milik Higgsfield AI |
+
+Penjelasan tiap skill ada di [SKILLS.md](SKILLS.md).
+
+### Sorotan: `kirim-ozolab`
+
+Skill untuk gateway WhatsApp **[Kirim by Ozolab](https://kirim.ozolab.id)**. Isinya semua endpoint REST API v1
+(`https://api.kirim.ozolab.id/v1`), aturan jendela 24 jam, `Idempotency-Key`, tabel kode galat beserta tindakannya,
+dan verifikasi tanda tangan webhook `X-Kirim-Signature`. Dokumentasi interaktif tersedia di
+[app.kirim.ozolab.id/docs](https://app.kirim.ozolab.id/docs).
+
+### Rules, agents, commands, hooks
+
+| Folder | Isi |
 |---|---|
-| `cpanel` | Deploy & manajemen shared hosting via cPanel/WHM |
-| `devops` | Docker, CI/CD, Nginx, deployment VPS |
-| `finance` | HPP, COGS, laba/rugi, cash flow, laporan keuangan |
-| `seo-analytics` | Meta tags, Open Graph, GA4, Core Web Vitals |
-| `whatsapp-api` | Integrasi WhatsApp Business API, chatbot, notifikasi |
-
-**Dari Anthropic** (Apache 2.0 — lihat [NOTICE.md](NOTICE.md)):
-`canvas-design`, `claude-api`, `clone-website`, `frontend-design`, `mcp-builder`,
-`pdf`, `react-pdf`, `skill-creator`, `webapp-testing`, `xlsx`
-
-**Dari Higgsfield** (lihat [NOTICE.md](NOTICE.md) — butuh langganan Higgsfield):
-`higgsfield-brandkit`, `higgsfield-generate`, `higgsfield-marketplace-cards`,
-`higgsfield-product-photoshoot`, `higgsfield-soul-id`, `higgsfield-video-explainer`,
-`higgsfield-websites`, `higgsfield-youtube-thumbnail`
-
-### `rules/` — 8 aturan project
-
-`api`, `auth`, `database`, `frontend`, `git`, `performance`, `security`, `testing`
-
-Aturan ini otomatis dibaca Claude Code sebagai instruksi project.
-
-### `agents/` — 7 subagent
-
-`code-reviewer`, `debugger`, `doc-writer`, `refactorer`, `security-auditor`,
-`test-writer`, `performance-optimizer`
-
-### `commands/` — 5 slash command
-
-`/deploy`, `/fix-issue`, `/pr-review`, `/scaffold`, `/status`
-
-### `hooks/` — 2 hook
-
-- `pre-commit.sh` — blokir `console.log` tertinggal & file sensitif (`.env`, `*.key`)
-- `lint-on-save.sh` — ESLint/Prettier otomatis saat simpan
+| `rules/` | `api`, `auth`, `database`, `frontend`, `git`, `performance`, `security`, `testing` |
+| `agents/` | `code-reviewer`, `debugger`, `doc-writer`, `performance-optimizer`, `refactorer`, `security-auditor`, `test-writer` |
+| `commands/` | `/deploy`, `/fix-issue`, `/pr-review`, `/scaffold`, `/status` |
+| `hooks/` | `pre-commit.sh` (blokir `console.log` tertinggal & berkas sensitif seperti `.env`, `*.key`), `lint-on-save.sh` (ESLint/Prettier saat simpan) |
 
 ## Catatan
 
-- `settings.local.json` sengaja tidak ikut (`.gitignore`) karena berisi preferensi mesin lokal.
-- Sesuaikan `rules/` dengan kebutuhan project kamu — isinya opinionated.
-- Untuk lisensi & atribusi pihak ketiga, baca [NOTICE.md](NOTICE.md).
+- `settings.local.json` tidak ikut (ada di `.gitignore`) karena berisi preferensi mesin lokal.
+- Isi `rules/` opinionated. Sesuaikan dengan proyekmu.
+- Skill pihak ketiga disalin pada tanggal tertentu. Untuk versi terbaru, ambil dari sumber resminya (tautan di [NOTICE.md](NOTICE.md)).
