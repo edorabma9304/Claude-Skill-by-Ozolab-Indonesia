@@ -32,6 +32,12 @@ dan skill bawaan Claude Code, dilisensikan **Apache 2.0**:
 `canvas-design`, `claude-api`, `clone-website`, `frontend-design`, `mcp-builder`,
 `pdf`, `react-pdf`, `skill-creator`, `webapp-testing`, `xlsx`
 
+Pada 10 Des 2026, `canvas-design`, `claude-api`, `frontend-design`, `mcp-builder`, `pdf`,
+`skill-creator`, `webapp-testing`, dan `xlsx` diperbarui ke versi
+[github.com/anthropics/skills](https://github.com/anthropics/skills) commit `c82f95b`
+(4 Des 2026), lengkap dengan `LICENSE.txt`, `scripts/`, dan berkas rujukannya.
+`clone-website` dan `react-pdf` tidak ada di repo itu, jadi tidak ikut diperbarui.
+
 Ditambahkan 10 Des 2026, dari [github.com/anthropics/skills](https://github.com/anthropics/skills)
 commit `c82f95b` (4 Des 2026):
 
