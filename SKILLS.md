@@ -7,7 +7,7 @@ skill dipakai, lalu baca seluruh `SKILL.md` sebelum mengerjakan tugasnya. Berkas
 `assets/` hanya dibuka bila `SKILL.md` menyuruh. Kolom **Butuh** menyebut syarat di luar repo; tanpa syarat itu skill
 tidak bisa dipakai penuh.
 
-Jumlah: **48 skill**. Lisensi tiap kelompok: lihat [NOTICE.md](NOTICE.md).
+Jumlah: **57 skill**. Lisensi tiap kelompok: lihat [NOTICE.md](NOTICE.md).
 
 ## Buatan Ozolab Indonesia (MIT, Bahasa Indonesia)
 
@@ -53,6 +53,15 @@ Beririsan dengan `seo-analytics`: untuk situs dan konteks Indonesia, `seo-analyt
 | [`skill-creator`](skills/skill-creator/SKILL.md) | Membuat, menguji, dan memperbaiki skill | Python |
 | [`webapp-testing`](skills/webapp-testing/SKILL.md) | Menguji web app lokal dengan Playwright: screenshot, log browser | Playwright |
 | [`xlsx`](skills/xlsx/SKILL.md) | Membuat atau mengedit spreadsheet `.xlsx`/`.csv` | Python + openpyxl |
+| [`algorithmic-art`](skills/algorithmic-art/SKILL.md) | Seni generatif dengan p5.js: flow field, sistem partikel, seeded randomness | — |
+| [`brand-guidelines`](skills/brand-guidelines/SKILL.md) | Menerapkan warna & tipografi resmi **Anthropic** ke artefak (bukan untuk brand lain) | — |
+| [`docx`](skills/docx/SKILL.md) | Membuat, membaca, mengedit dokumen Word `.docx`/`.dotx` | Python, LibreOffice (beberapa fitur) |
+| [`pptx`](skills/pptx/SKILL.md) | Membuat, membaca, mengedit presentasi `.pptx`/`.potx` | Python / Node.js, LibreOffice (beberapa fitur) |
+| [`internal-comms`](skills/internal-comms/SKILL.md) | Komunikasi internal: laporan status, update pimpinan, newsletter, FAQ insiden | — |
+| [`learn`](skills/learn/SKILL.md) | User ingin *memahami* cara/kenapa sesuatu bekerja (ajari, jelaskan), bukan menyelesaikan tugas | — |
+| [`slack-gif-creator`](skills/slack-gif-creator/SKILL.md) | GIF animasi yang dioptimalkan untuk Slack | Python + Pillow |
+| [`theme-factory`](skills/theme-factory/SKILL.md) | Menerapkan salah satu dari 10 tema warna/font ke slide, dokumen, atau halaman HTML | — |
+| [`web-artifacts-builder`](skills/web-artifacts-builder/SKILL.md) | Artefak HTML kompleks multi-komponen dengan React, Tailwind, shadcn/ui | Node.js |
 
 ## Superpowers — Jesse Vincent (MIT, Bahasa Inggris)
 
@@ -102,7 +111,8 @@ Semua skill di bawah butuh **akun & langganan Higgsfield** serta CLI `higgsfield
 | WhatsApp lewat penyedia lain / Cloud API langsung | `whatsapp-api` |
 | SEO situs Indonesia | `seo-analytics`, lalu `seo-audit`/`schema` untuk detail |
 | PDF dari kode React | `react-pdf`; olah berkas PDF yang sudah ada: `pdf` |
-| Desain halaman web | `frontend-design`; visual statis: `canvas-design` |
+| Desain halaman web | `frontend-design`; visual statis: `canvas-design`; seni generatif: `algorithmic-art` |
+| Artefak HTML | Satu halaman: `frontend-design`; multi-komponen React + shadcn: `web-artifacts-builder`; beri tema: `theme-factory` |
 | Membuat skill baru | `skill-creator` (eval & benchmark) atau `writing-skills` (uji tekanan ala TDD) |
 | Debugging | `systematic-debugging` di sesi utama; agent `debugger` untuk didelegasikan |
 | Review kode | `requesting-code-review` / `receiving-code-review`; agent `code-reviewer` untuk didelegasikan |

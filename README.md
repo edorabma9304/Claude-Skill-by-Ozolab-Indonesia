@@ -1,7 +1,7 @@
 # Claude Skill by Ozolab Indonesia
 
 Kumpulan konfigurasi [Claude Code](https://claude.com/claude-code) yang dipakai sehari-hari di Ozolab Indonesia:
-**48 skill**, 8 aturan proyek, 7 subagent, 5 slash command, dan 2 hook.
+**57 skill**, 8 aturan proyek, 7 subagent, 5 slash command, dan 2 hook.
 
 - Daftar lengkap skill, kapan dipakai, dan syaratnya: **[SKILLS.md](SKILLS.md)**
 - Lisensi & atribusi pihak ketiga: **[NOTICE.md](NOTICE.md)**
@@ -32,7 +32,7 @@ Setiap skill yang terpasang menambah nama dan deskripsinya ke konteks di **setia
 ## Isi repo
 
 ```
-skills/     48 skill — satu folder per skill, berisi SKILL.md (+ references/, scripts/, assets/ bila perlu)
+skills/     57 skill — satu folder per skill, berisi SKILL.md (+ references/, scripts/, assets/ bila perlu)
 rules/      8 aturan proyek, dibaca Claude Code sebagai instruksi
 agents/     7 subagent
 commands/   5 slash command
@@ -48,7 +48,7 @@ NOTICE.md   lisensi per kelompok skill
 |---|---|---|
 | Buatan Ozolab (Bahasa Indonesia) | `kirim-ozolab`, `whatsapp-api`, `cpanel`, `devops`, `finance`, `seo-analytics` | MIT |
 | Marketing — Corey Haines | `product-marketing`, `copywriting`, `cro`, `competitors`, `directory-submissions`, `programmatic-seo`, `schema`, `seo-audit`, `site-architecture` | MIT |
-| Anthropic | `canvas-design`, `claude-api`, `clone-website`, `frontend-design`, `mcp-builder`, `pdf`, `react-pdf`, `skill-creator`, `webapp-testing`, `xlsx` | Apache 2.0 |
+| Anthropic | `canvas-design`, `claude-api`, `clone-website`, `frontend-design`, `mcp-builder`, `pdf`, `react-pdf`, `skill-creator`, `webapp-testing`, `xlsx`, `docx`, `pptx`, `algorithmic-art`, `brand-guidelines`, `internal-comms`, `learn`, `slack-gif-creator`, `theme-factory`, `web-artifacts-builder` | Apache 2.0 |
 | Superpowers — Jesse Vincent | `using-superpowers`, `brainstorming`, `writing-plans`, `executing-plans`, `subagent-driven-development`, `dispatching-parallel-agents`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`, `receiving-code-review`, `using-git-worktrees`, `finishing-a-development-branch`, `writing-skills`, `diagnosing-superpowers` | MIT |
 | Higgsfield (butuh langganan Higgsfield) | `higgsfield-generate`, `higgsfield-brandkit`, `higgsfield-product-photoshoot`, `higgsfield-marketplace-cards`, `higgsfield-soul-id`, `higgsfield-video-explainer`, `higgsfield-websites`, `higgsfield-youtube-thumbnail` | Milik Higgsfield AI |
 

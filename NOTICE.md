@@ -32,6 +32,19 @@ dan skill bawaan Claude Code, dilisensikan **Apache 2.0**:
 `canvas-design`, `claude-api`, `clone-website`, `frontend-design`, `mcp-builder`,
 `pdf`, `react-pdf`, `skill-creator`, `webapp-testing`, `xlsx`
 
+Ditambahkan 10 Des 2026, dari [github.com/anthropics/skills](https://github.com/anthropics/skills)
+commit `c82f95b` (4 Des 2026):
+
+`algorithmic-art`, `brand-guidelines`, `docx`, `pptx`, `internal-comms`,
+`slack-gif-creator`, `theme-factory`, `web-artifacts-builder`
+
+Serta `learn`, dari salinan skill claude.ai (tidak ada di repo publik Anthropic);
+berkas `skills/learn/LICENSE.txt` menyatakan Apache 2.0.
+
+Setiap folder skill di atas membawa `LICENSE.txt` sendiri. Catatan atribusi pihak ketiga
+dari repo Anthropic (FFmpeg, imageio, font SIL OFL, dll.) disalin ke
+`licenses/anthropic-skills-THIRD_PARTY_NOTICES.md`.
+
 Teks lisensi lengkap ada di `skills/skill-creator/LICENSE.txt`.
 Hak cipta tetap pada Anthropic PBC. Disertakan di sini untuk kemudahan pemakaian —
 untuk versi terbaru, ambil langsung dari repo resminya.
